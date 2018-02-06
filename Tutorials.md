@@ -62,7 +62,7 @@ DnsDB Python API主要使用`dnsdb_sdk.api.APIClient`类。
 
 * `get_api_user` 获取当前API User的信息。
 * `search_dns` 查询DNS记录，支持分页查询，最多可获取前10000条查询结果。
-* `scan` 查询DNS记录，不支持分页查询，可以获取所有的查询结果。
+* `scan_dns` 查询DNS记录，不支持分页查询，可以获取所有的查询结果。
 
 ## 创建客户端
 
